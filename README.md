@@ -1,27 +1,13 @@
-# NikitaMatkovskiy
-
-# Привіт, я Nikita Matkovskiy 👋
-
-Вивчаю Python і створюю невеликі проекти, щоб практикуватися.
-
-## Чим займаюся
-- 🐍 Вивчаю Python
-
-## Мої проекти
-
-
-## Контакти
-
-
-# Hi, I'm NikitaMatkovskiy 👋
+# Hi, I'm Nikita Matkovskiy 👋
 
 I'm learning Python and building small projects to practice.
 
 ## What I'm up to
 - 🐍 Learning Python
-
+- 🎮 Currently building a "Guess the Number" game
 
 ## My Projects
+- Coming soon: a console "Guess the Number" game written in Python
 
 ## Contact
-- Email:
+- GitHub: [NikitaMatkovskiy](https://github.com/NikitaMatkovskiy)
