@@ -10,4 +10,4 @@ I'm learning Python and building small projects to practice.
 - Coming soon: a console "Guess the Number" game written in Python
 
 ## Contact
-- GitHub: [NikitaMatkovskiy](https://github.com/NikitaMatkovskiy)
+- GitHub: [N-Matkovskiy](https://github.com/N-Matkovskiy)
