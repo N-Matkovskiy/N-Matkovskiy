@@ -7,7 +7,7 @@ I'm learning Python and building small projects to practice.
 - 🎮 Currently building a "Guess the Number" game
 
 ## My Projects
-- Coming soon: a console "Guess the Number" game written in Python
+- - [Number Guessing Game](https://github.com/N-Matkovskiy/guess-the-number): a console game in Python
 
 ## Contact
 - GitHub: [N-Matkovskiy](https://github.com/N-Matkovskiy)
